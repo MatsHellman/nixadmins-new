@@ -10,7 +10,9 @@ description = "My About page"
 A geek, I really enjoy new technology, mostly because there is always something
 new to learn. I used to work as a Premier Field Engineer at Microsoft
 specializing in Windows and Configuration Manager. The time spent there was
-a lot of fun. Now I work as a IT Manager for a non-profit organization. Less tech, more painting the future. Still having a lot to do with technology and getting to work with the cloud and our on-prem infrastructure.
+a lot of fun and I learned a lot during my time there. 
+The travel got the better of me with 2 young kids at home and I decided it was time to do something different. I worked as a solutions architect for 4 years designing the modern workpalce and then decided to go back to my roots.
+I now work as a IT Manager for, [Folkhälsan](https://folkhalsan.fi "Folkhälsan is the largest Swedish-speaking organization in Finland that works for better health and quality of life") non-profit organization. My days now contain less hands-on tech but still doing a lot with technology and some hands on with our cloud and security infrastructure.
   
 As everyone who's in tech knows, it's really hard to just leave the tinkering
 behind, so now I do that at home in my own personal projects and write about it
