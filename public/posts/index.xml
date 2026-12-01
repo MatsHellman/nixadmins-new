@@ -1,19 +1,50 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
         <title>Posts on Ramblings of an old geek</title>
-        <link>http://localhost:1313/posts/</link>
+        <link>https://nixadmins.net/posts/</link>
         <description>Recent content in Posts on Ramblings of an old geek</description>
         <generator>Hugo -- gohugo.io</generator>
         <language>en-us</language>
-        <lastBuildDate>Mon, 07 Jul 2025 00:00:00 +0000</lastBuildDate>
-        <atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+        <lastBuildDate>Tue, 01 Dec 2026 22:11:28 +0200</lastBuildDate>
+        <atom:link href="https://nixadmins.net/posts/index.xml" rel="self" type="application/rss+xml" />
+        
+        <item>
+            <title>The Return to Slackware</title>
+            <link>https://nixadmins.net/posts/the-return-to-slackware/</link>
+            <pubDate>Tue, 01 Dec 2026 22:11:28 +0200</pubDate>
+            
+            <guid>https://nixadmins.net/posts/the-return-to-slackware/</guid>
+            <description>&lt;p&gt;The year was 2002, my brothers friend came over with a cd containing Slackware 9.0 (I think). Our plan was to install Slackware on my awfull Compaq PC and get the internal Windows ADSL modem working on the computer. I think John sat there for 6 hours before we had the install done and we were connected to the internet. What a feeling.&lt;/p&gt;
+&lt;p&gt;A year earlier I bought a magazine in a cornerstore and it contained a Finnish Linux distribution, I can&amp;rsquo;t remember the name anymore but it used RPM&amp;rsquo;s to manage packages and during the installation you could slap Bill Gates who tried to run and install Windows on all PC:s. Times were different, but I was hooked.
+I never got it to work properly but it still gave me the spark to get John to install Linux on my PC.&lt;/p&gt;</description>
+            <content type="html"><![CDATA[<p>The year was 2002, my brothers friend came over with a cd containing Slackware 9.0 (I think). Our plan was to install Slackware on my awfull Compaq PC and get the internal Windows ADSL modem working on the computer. I think John sat there for 6 hours before we had the install done and we were connected to the internet. What a feeling.</p>
+<p>A year earlier I bought a magazine in a cornerstore and it contained a Finnish Linux distribution, I can&rsquo;t remember the name anymore but it used RPM&rsquo;s to manage packages and during the installation you could slap Bill Gates who tried to run and install Windows on all PC:s. Times were different, but I was hooked.
+I never got it to work properly but it still gave me the spark to get John to install Linux on my PC.</p>
+<h2 id="linux-journey">Linux journey</h2>
+<p>So there I was, with my first working Linux installation that actually got me on the internet with the ADSL connection. Everything was new, I read documentation in Slackware, set up Apache, BIND, Samba for my Windows devices. Man those were the days.</p>
+<p>I found an old Cyrix desktop with a 120MHz CPU that became the home server, my first homelab. It ran the full stack, Apache, Bind, Postfix for mail and Squirrelmail for webmail. I was so struck with how much you could actually build with an old PC and a ever growing interest in IT.</p>
+<p>During the first years I tried everything and I mean everything. I ran Redhat 7.2, 8.0 and I think 9.0. I tried Debian, back to Slackware and a lot of other distros I can&rsquo;t remeber as well.
+After distrohopping a while I found <a href="https://www.gentoo.org">Gentoo</a>, what a rush, everything was compiled, setup just like in Slackware, by modifyign text files. I was so hooked, the forums were a inviting place for a young man just starting his journey in Linux and I spent <em>alot</em> of time compiling packages and enjoying portage and the fact it was able to resolve dependencies. This went on until 2006 when I got my first real IT job, I still played around with Linux but had to use Windows and learn it as well.</p>
+<h2 id="venturing-away-from-linux">Venturing away from Linux</h2>
+<p>After my first 5 years in IT I decided it was time to become a consultant, I had been working on Windows and especially Windows management with System Center Configuration Manger 2007 for a while at this point, so that&rsquo;s what I started doing as a consultant. Fast forward a year and I was working for Microsoft as a PFE supporting organisations in EMEA with ConfigMGR and Windows. I did not do anything with Linux until around 2018.</p>
+<h2 id="i3wm">i3wm</h2>
+<p>I watched a presentation, Jessie Frazell who ran containers on her laptop for every piece of software and she used i3wm. At this point I was still working at Microsoft but I just had to try Debian and i3wm on a old Lenovo X1 Carbon. Everything came back to me, the simplicity of the operating system, how much fun it was configuruing and maintaining, a fresh wind in all my Microsoft work. This is the turning point for me.</p>
+<h2 id="arch-ubuntu-fedora-and-the-spins">Arch, Ubuntu, Fedora and the spins</h2>
+<p>After 2018 I started using Linux again, not on my main rig but here and ther. I left Microsoft in late 2018 and after that Linux became a normal thing at home. I setup a homelab again and started creating Virtual Machines for different tasks. Arch has ever since been my distro, I use Ubuntu in server and I have tried Fedora on my desktop but it never stuck, I always went back o Arch for the simplicity and because I understood it.</p>
+<h2 id="slackware-150">Slackware 15.0</h2>
+<p>The year is now 2026, I&rsquo;ve used Arch Linux on my main gamining desktop for 4 years now and I had a video in my feed showing Slackware. I just had to try it out.
+It has only been on my desktop for a few days now but the basics are working, I got my games running on it and using the 6.18.65 kernel I haven&rsquo;t had a single issue with nVidia drivers or anything else for that matter.</p>
+<p><img src="/images/slackware-1.12.26.png" alt="Slackware 15.0 desktop"></p>
+<p>It took me less than an hour from getting the ISO to having a setup with nVidia drivers and my own kerenl. And how cool is it to be able to come back to Slackware all theese years later. The system still feels like home, I like the design although I don&rsquo;t hate Arch either. Time will tell how long I will stay on Slackware but for now I enjoy being a &ldquo;slacker&rdquo;. In my Github I will keep a repo for settings etc in case I ever have to do this again, but for now. Slackware is my home.</p>
+]]></content>
+        </item>
         
         <item>
             <title>Time to update the blog</title>
-            <link>http://localhost:1313/posts/time-to-update-the-blog/</link>
+            <link>https://nixadmins.net/posts/time-to-update-the-blog/</link>
             <pubDate>Mon, 07 Jul 2025 00:00:00 +0000</pubDate>
             
-            <guid>http://localhost:1313/posts/time-to-update-the-blog/</guid>
+            <guid>https://nixadmins.net/posts/time-to-update-the-blog/</guid>
             <description>&lt;p&gt;I&amp;rsquo;ve looked at my blog from time to time all these years when it&amp;rsquo;s been
 laying dormant. I used to be a active blogger years ago but then life got
 in the way, I did not have the time for it anymore. At the time I was traveling
@@ -49,10 +80,10 @@ I had published back when my blog was getting weekly updates.</p>
         
         <item>
             <title>Issues with Coreboot and a workaround</title>
-            <link>http://localhost:1313/posts/coreboot-issues/</link>
+            <link>https://nixadmins.net/posts/coreboot-issues/</link>
             <pubDate>Thu, 03 Dec 2020 08:09:26 +0300</pubDate>
             
-            <guid>http://localhost:1313/posts/coreboot-issues/</guid>
+            <guid>https://nixadmins.net/posts/coreboot-issues/</guid>
             <description>&lt;p&gt;A while ago I stole the SSD drive from my Lenovo X220 to use it in another
 device. The poor X220 has been dormant in storage ever since. This week I finally
 had time to install the new drive in it and install Debian testing on it.&lt;/p&gt;
@@ -84,10 +115,10 @@ I will continue to look for a more premanent solution for the issue but for now 
         
         <item>
             <title>Blog moving to GitHub</title>
-            <link>http://localhost:1313/posts/moved-to-github/</link>
+            <link>https://nixadmins.net/posts/moved-to-github/</link>
             <pubDate>Thu, 29 Oct 2020 08:09:26 +0300</pubDate>
             
-            <guid>http://localhost:1313/posts/moved-to-github/</guid>
+            <guid>https://nixadmins.net/posts/moved-to-github/</guid>
             <description>&lt;p&gt;It&amp;rsquo;s the time of year when Wordpress.com is reminding me to renew my subscription
 and since I really don&amp;rsquo;t blog as much as I used to back in the days, the price
 is just a bit to high.&lt;/p&gt;
@@ -134,10 +165,10 @@ everything is seconds away.</p>
         
         <item>
             <title>Lenovo X220 audio control in i3wm</title>
-            <link>http://localhost:1313/posts/lenovo-x220-and-audio-control-in-i3wm/</link>
+            <link>https://nixadmins.net/posts/lenovo-x220-and-audio-control-in-i3wm/</link>
             <pubDate>Tue, 21 Apr 2020 08:09:26 -0700</pubDate>
             
-            <guid>http://localhost:1313/posts/lenovo-x220-and-audio-control-in-i3wm/</guid>
+            <guid>https://nixadmins.net/posts/lenovo-x220-and-audio-control-in-i3wm/</guid>
             <description>&lt;p&gt;This will serve as a note to myself as I found myself really looking for it
 every time I redid the device.&lt;/p&gt;
 &lt;p&gt;The Lenovo X220 has audio control buttons above the keyboard and they are nice
@@ -166,10 +197,10 @@ Volume up and down works as well.</p>
         
         <item>
             <title>Adventures in i3 land</title>
-            <link>http://localhost:1313/posts/adventures-in-i3-land/</link>
+            <link>https://nixadmins.net/posts/adventures-in-i3-land/</link>
             <pubDate>Sat, 11 Apr 2020 00:00:00 +0000</pubDate>
             
-            <guid>http://localhost:1313/posts/adventures-in-i3-land/</guid>
+            <guid>https://nixadmins.net/posts/adventures-in-i3-land/</guid>
             <description>&lt;p&gt;As a geek I do like a lot of the modern things. At work I spend my time working
 with device services ranging from cloud services like Intune to things like
 traditional printing in factory floors.&lt;/p&gt;
@@ -280,10 +311,10 @@ Management Engine, I don’t have to, but I want to. Tinkering is still fun.</p>
         
         <item>
             <title>Scrolling with an external mouse in MacOS</title>
-            <link>http://localhost:1313/posts/scrolling-with-an-external-mouse-on-macos/</link>
+            <link>https://nixadmins.net/posts/scrolling-with-an-external-mouse-on-macos/</link>
             <pubDate>Tue, 03 Dec 2019 08:00:00 +0300</pubDate>
             
-            <guid>http://localhost:1313/posts/scrolling-with-an-external-mouse-on-macos/</guid>
+            <guid>https://nixadmins.net/posts/scrolling-with-an-external-mouse-on-macos/</guid>
             <description>&lt;p&gt;If you have used a Mac with an external mouse you know there is something funky
 about this. In MacOS you can not individually select the scroll direction for a
 external mouse vs the trackpad. The trackpad when you want to scroll down a page
@@ -320,10 +351,10 @@ living again.</p>
         
         <item>
             <title>MacOS black screen after sleep</title>
-            <link>http://localhost:1313/posts/macos-black-screen-after-sleep/</link>
+            <link>https://nixadmins.net/posts/macos-black-screen-after-sleep/</link>
             <pubDate>Tue, 03 Dec 2019 06:00:00 +0300</pubDate>
             
-            <guid>http://localhost:1313/posts/macos-black-screen-after-sleep/</guid>
+            <guid>https://nixadmins.net/posts/macos-black-screen-after-sleep/</guid>
             <description>&lt;p&gt;Yesterday I decided it was time to upgrade my MacBook Pro 2018 from Mojave to
 Catalina. Easy update but in the future if someone tells you Windows 10 upgrades
 are slow, ask them to try it on a Mac. I can update all Windows devices in my
@@ -362,10 +393,10 @@ the above, enjoy and you are welcome.</p>
         
         <item>
             <title>MacOS : Unhide dock faster</title>
-            <link>http://localhost:1313/posts/macos-unhide-dock-faster/</link>
+            <link>https://nixadmins.net/posts/macos-unhide-dock-faster/</link>
             <pubDate>Mon, 02 Dec 2019 08:00:00 +0300</pubDate>
             
-            <guid>http://localhost:1313/posts/macos-unhide-dock-faster/</guid>
+            <guid>https://nixadmins.net/posts/macos-unhide-dock-faster/</guid>
             <description>&lt;p&gt;As I’ve stated I more or less cross paths almost on a daily basis with all the
 major operating systems. Most of the time my main driver is the 2018 MacBook Pro
 which is with me whenever I leave the comfort of the home-office.&lt;/p&gt;
@@ -401,10 +432,10 @@ appears fast enough the few times I really need it.</p>
         
         <item>
             <title>Hey, where&#39;s my Yubikey?</title>
-            <link>http://localhost:1313/posts/hey-wheres-my-yubikey/</link>
+            <link>https://nixadmins.net/posts/hey-wheres-my-yubikey/</link>
             <pubDate>Fri, 22 Nov 2019 08:00:00 +0300</pubDate>
             
-            <guid>http://localhost:1313/posts/hey-wheres-my-yubikey/</guid>
+            <guid>https://nixadmins.net/posts/hey-wheres-my-yubikey/</guid>
             <description>&lt;p&gt;This post is just for myself to remember this as it was behind so many clicks
 on the oh so phenomenal &lt;a href=&#34;https://wiki.archlinux.org&#34; title=&#34;ArchLinux Wiki&#34;&gt;ArchWiki&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;For many years I have been using multifactor authentication where possible.
@@ -455,10 +486,10 @@ placeholder for me to remember what I did if I ever run into it again.</p>
         
         <item>
             <title>Nixadmins.net back from hiatus</title>
-            <link>http://localhost:1313/posts/nixadmins-back-from-hiatus/</link>
+            <link>https://nixadmins.net/posts/nixadmins-back-from-hiatus/</link>
             <pubDate>Thu, 21 Nov 2019 08:00:00 +0300</pubDate>
             
-            <guid>http://localhost:1313/posts/nixadmins-back-from-hiatus/</guid>
+            <guid>https://nixadmins.net/posts/nixadmins-back-from-hiatus/</guid>
             <description>&lt;p&gt;I can’t believe it’s now 7 years since I was actively posting content. Why? I
 started as a Field Engineer at Microsoft and could not find the time nor energy
 to keep creating quality content. It’s now a year since I changed my role
